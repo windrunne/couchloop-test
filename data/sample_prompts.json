@@ -1,0 +1,252 @@
+[
+  {
+    "id": "prompt_001",
+    "text": "What is one thing you're grateful for today that you might have overlooked yesterday?",
+    "theme": "mindfulness",
+    "tags": ["gratitude", "daily reflection", "appreciation"],
+    "difficulty_level": "beginner",
+    "estimated_duration": 5,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_002",
+    "text": "Describe a moment this week when you felt truly creative. What sparked that feeling?",
+    "theme": "creativity",
+    "tags": ["creative expression", "inspiration", "weekly reflection"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 10,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_003",
+    "text": "What is one goal you've been putting off, and what's the smallest step you could take toward it today?",
+    "theme": "goal_setting",
+    "tags": ["goals", "action planning", "procrastination"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 8,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_004",
+    "text": "Think of a recent challenge you faced. What did you learn about yourself through that experience?",
+    "theme": "self_reflection",
+    "tags": ["challenges", "personal growth", "learning"],
+    "difficulty_level": "advanced",
+    "estimated_duration": 15,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_005",
+    "text": "What motivates you to get out of bed each morning? How has this changed over time?",
+    "theme": "motivation",
+    "tags": ["daily motivation", "purpose", "change"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 12,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_006",
+    "text": "Describe a relationship in your life that has taught you something valuable. What was the lesson?",
+    "theme": "relationships",
+    "tags": ["relationships", "learning", "connection"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 10,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_007",
+    "text": "What does success mean to you personally, and how does it differ from society's definition?",
+    "theme": "personal_growth",
+    "tags": ["success", "values", "society"],
+    "difficulty_level": "advanced",
+    "estimated_duration": 15,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_008",
+    "text": "How do you typically respond to stress, and what's one healthy coping mechanism you'd like to develop?",
+    "theme": "stress_management",
+    "tags": ["stress", "coping", "health"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 10,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_009",
+    "text": "What's one skill you've always wanted to learn, and what's preventing you from starting?",
+    "theme": "career",
+    "tags": ["skills", "learning", "barriers"],
+    "difficulty_level": "beginner",
+    "estimated_duration": 8,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_010",
+    "text": "How do you prioritize your physical and mental health, and what's one area you'd like to improve?",
+    "theme": "health",
+    "tags": ["health", "wellness", "balance"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 12,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_011",
+    "text": "What's a belief you held strongly in the past that you've since changed your mind about?",
+    "theme": "self_reflection",
+    "tags": ["beliefs", "change", "growth"],
+    "difficulty_level": "advanced",
+    "estimated_duration": 15,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_012",
+    "text": "Describe a time when you felt completely in flow. What were you doing and how did it feel?",
+    "theme": "creativity",
+    "tags": ["flow state", "engagement", "experience"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 10,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_013",
+    "text": "What's one thing you do for yourself that brings you genuine joy, and how often do you make time for it?",
+    "theme": "mindfulness",
+    "tags": ["joy", "self-care", "time"],
+    "difficulty_level": "beginner",
+    "estimated_duration": 7,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_014",
+    "text": "If you could have a conversation with your future self in 10 years, what would you ask?",
+    "theme": "personal_growth",
+    "tags": ["future", "conversation", "time"],
+    "difficulty_level": "advanced",
+    "estimated_duration": 15,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_015",
+    "text": "What's one habit you've successfully changed in your life, and what made the change stick?",
+    "theme": "motivation",
+    "tags": ["habits", "change", "success"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 10,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_016",
+    "text": "How do you define work-life balance, and what does it look like in your ideal scenario?",
+    "theme": "career",
+    "tags": ["work-life balance", "ideals", "definition"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 12,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_017",
+    "text": "What's one piece of advice you would give to your younger self, and why?",
+    "theme": "self_reflection",
+    "tags": ["advice", "youth", "wisdom"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 10,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_018",
+    "text": "Describe a moment when you felt proud of someone else's achievement. What made it meaningful?",
+    "theme": "relationships",
+    "tags": ["pride", "achievement", "connection"],
+    "difficulty_level": "beginner",
+    "estimated_duration": 8,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_019",
+    "text": "What's one fear you've overcome, and how did you do it?",
+    "theme": "personal_growth",
+    "tags": ["fear", "overcoming", "courage"],
+    "difficulty_level": "advanced",
+    "estimated_duration": 15,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_020",
+    "text": "How do you recharge when you're feeling emotionally drained?",
+    "theme": "stress_management",
+    "tags": ["recharging", "emotional health", "self-care"],
+    "difficulty_level": "beginner",
+    "estimated_duration": 8,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_021",
+    "text": "What's one creative project you've been thinking about but haven't started yet?",
+    "theme": "creativity",
+    "tags": ["creative projects", "ideas", "starting"],
+    "difficulty_level": "beginner",
+    "estimated_duration": 7,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_022",
+    "text": "Describe a time when you had to make a difficult decision. How did you approach it?",
+    "theme": "self_reflection",
+    "tags": ["decision making", "difficult choices", "process"],
+    "difficulty_level": "advanced",
+    "estimated_duration": 15,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_023",
+    "text": "What's one thing you've learned about yourself through your relationships with others?",
+    "theme": "relationships",
+    "tags": ["self-discovery", "relationships", "learning"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 12,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_024",
+    "text": "How do you stay motivated when working toward long-term goals?",
+    "theme": "motivation",
+    "tags": ["long-term goals", "motivation", "persistence"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 10,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  },
+  {
+    "id": "prompt_025",
+    "text": "What's one boundary you've set in your life that has made a positive difference?",
+    "theme": "personal_growth",
+    "tags": ["boundaries", "positive change", "self-care"],
+    "difficulty_level": "intermediate",
+    "estimated_duration": 10,
+    "created_at": "2025-09-26T00:00:00Z",
+    "updated_at": "2025-09-26T00:00:00Z"
+  }
+]
